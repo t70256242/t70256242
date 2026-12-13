@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ayorinde 👋
 
-<!--
-**t70256242/t70256242** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML engineer building **LLM applications that hold up in production**: retrieval-augmented
+generation, tool-calling agents, and the evaluation and monitoring around them.
 
-Here are some ideas to get you started:
+📍 <City, Country> · 💼 Open to AI/ML engineering roles · 📫 <email> · [LinkedIn](<url>)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured
+- **[DocPilot](https://github.com/t70256242/docpilot)**: RAG + agent service with hybrid pgvector
+  search, an evaluation harness that gates CI, Prometheus/Grafana monitoring, Docker and Terraform for AWS.
+- **[<ML project>](link)**: <one line: problem, approach, result>
+- **[<CV project>](link)**: <one line>
+
+### Stack
+Python · FastAPI · PostgreSQL/pgvector · OpenAI/Anthropic/Ollama · scikit-learn · PyTorch/YOLO ·
+Docker · AWS (ECS, RDS) · Terraform · GitHub Actions · Prometheus/Grafana
