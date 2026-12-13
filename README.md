@@ -3,7 +3,7 @@
 AI/ML engineer building **LLM applications that hold up in production**: retrieval-augmented
 generation, tool-calling agents, and the evaluation and monitoring around them.
 
-📍 Kent, United Kingdom · 💼 Open to AI/ML engineering roles · 📫 ayorindeayodele224@gmail.com · [LinkedIn]((https://www.linkedin.com/in/ayo-ayorinde/))
+📍 Kent, United Kingdom · 💼 Open to AI/ML engineering roles · 📫 ayorindeayodele224@gmail.com · LinkedIn https://www.linkedin.com/in/ayo-ayorinde
 
 ### Featured
 - **[DocPilot](https://github.com/t70256242/docpilot)**: RAG + agent service with hybrid pgvector
